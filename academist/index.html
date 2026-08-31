@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPorto — Online Learning Platform</title>
+  <meta name="description" content="EduPorto is a modern online learning platform. Learn from expert instructors, join courses and grow your skills." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Poppins', 'sans-serif'],
+          },
+          colors: {
+            brand: { DEFAULT: '#00b894', dark: '#009e7f', light: '#e6fbf5' },
+            ink: '#1f2a44',
+            sky: { DEFAULT: '#0984e3', dark: '#0769b5' },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: #00b894; transition: width .25s; }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+    .card-hover { transition: transform .25s, box-shadow .25s; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 18px 40px -18px rgba(0,0,0,.35); }
+  </style>
+</head>
+<body class="font-sans text-ink bg-white">
+
+  <!-- Top bar -->
+  <div class="bg-ink text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 h-10 flex items-center justify-between">
+      <div class="flex items-center gap-5 hidden sm:flex">
+        <span class="flex items-center gap-2"><span class="text-brand">📞</span> +1 (555) 123-4567</span>
+        <span class="flex items-center gap-2"><span class="text-brand">✉️</span> hello@eduporto.com</span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <a href="login.html" class="hover:text-brand transition">Log in</a>
+        <a href="contact.html" class="hover:text-brand transition">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="header" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="w-10 h-10 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold text-xl">E</span>
+        <span class="font-display font-extrabold text-2xl tracking-tight">Edu<span class="text-brand">Porto</span></span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 font-medium">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="courses.html" class="px-5 py-2.5 rounded-full bg-ink text-white hover:bg-brand transition font-medium">Browse courses</a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-gray-100 bg-white">
+      <nav class="flex flex-col px-4 py-4 gap-1 font-medium">
+        <a href="index.html" class="px-3 py-3 rounded-lg bg-brand-light text-brand">Home</a>
+        <a href="about.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">About</a>
+        <a href="courses.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Courses</a>
+        <a href="news.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">News</a>
+        <a href="contact.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Contact</a>
+        <a href="courses.html" class="mt-2 px-3 py-3 rounded-lg bg-ink text-white text-center">Browse courses</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="assets/images/hero/slider-home-1.jpg" alt="" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/30"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 py-24 lg:py-36">
+      <div class="max-w-2xl text-white">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-brand/20 text-brand-light font-medium text-sm mb-5">🚀 1,200+ courses · 85,000 students</span>
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-tight">Learn without limits. <span class="text-brand">Grow with us.</span></h1>
+        <p class="mt-6 text-lg text-white/80 max-w-xl">Join EduPorto and learn from world-class instructors. Build real skills with hands-on projects, live lessons and a community that supports you.</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="courses.html" class="px-7 py-3.5 rounded-full bg-brand text-white font-semibold hover:bg-brand-dark transition">Start learning</a>
+          <a href="about.html" class="px-7 py-3.5 rounded-full bg-white/10 text-white font-semibold hover:bg-white/20 transition backdrop-blur">How it works</a>
+        </div>
+
+        <!-- Search -->
+        <form class="mt-10 bg-white rounded-2xl p-2 flex flex-col sm:flex-row shadow-xl max-w-xl" onsubmit="return false;">
+          <input type="text" placeholder="What do you want to learn?" class="flex-1 px-4 py-3 outline-none text-ink rounded-xl" />
+          <button class="mt-2 sm:mt-0 px-6 py-3 rounded-xl bg-sky text-white font-semibold hover:bg-sky-dark transition">Search</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="bg-brand text-white">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div><div class="font-display text-4xl font-extrabold">1,240+</div><div class="mt-1 text-white/80">Online courses</div></div>
+      <div><div class="font-display text-4xl font-extrabold">85k</div><div class="mt-1 text-white/80">Active students</div></div>
+      <div><div class="font-display text-4xl font-extrabold">320</div><div class="mt-1 text-white/80">Expert instructors</div></div>
+      <div><div class="font-display text-4xl font-extrabold">4.9</div><div class="mt-1 text-white/80">Average rating</div></div>
+    </div>
+  </section>
+
+  <!-- Popular courses -->
+  <section class="max-w-7xl mx-auto px-4 py-20">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-brand font-semibold">POPULAR COURSES</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">Courses our students love</h2>
+      </div>
+      <a href="courses.html" class="text-sky font-semibold hover:underline">View all courses →</a>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+      <!-- card -->
+      <article class="card-hover rounded-2xl overflow-hidden border border-gray-100 bg-white">
+        <div class="relative"><img src="assets/images/courses/courses-2-7.jpg" alt="" class="h-48 w-full object-cover" /><span class="absolute top-3 left-3 bg-brand text-white text-xs font-semibold px-3 py-1 rounded-full">Design</span></div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-sm text-gray-500"><span>★ 4.9</span><span>·</span><span>128 lessons</span></div>
+          <h3 class="font-display font-bold text-lg mt-2"><a href="course-detail.html" class="hover:text-brand">UI/UX Design Masterclass</a></h3>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-sky/20 grid place-items-center text-sky text-sm font-bold">A</span><span class="text-sm text-gray-600">Amelia Stone</span></div>
+            <span class="font-display font-extrabold text-brand">$49</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card-hover rounded-2xl overflow-hidden border border-gray-100 bg-white">
+        <div class="relative"><img src="assets/images/courses/courses-2-8.jpg" alt="" class="h-48 w-full object-cover" /><span class="absolute top-3 left-3 bg-sky text-white text-xs font-semibold px-3 py-1 rounded-full">Development</span></div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-sm text-gray-500"><span>★ 4.8</span><span>·</span><span>96 lessons</span></div>
+          <h3 class="font-display font-bold text-lg mt-2"><a href="course-detail.html" class="hover:text-brand">Full-Stack Web Development</a></h3>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-brand/20 grid place-items-center text-brand text-sm font-bold">M</span><span class="text-sm text-gray-600">Marcus Lee</span></div>
+            <span class="font-display font-extrabold text-brand">$79</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card-hover rounded-2xl overflow-hidden border border-gray-100 bg-white">
+        <div class="relative"><img src="assets/images/courses/courses-7.jpg" alt="" class="h-48 w-full object-cover" /><span class="absolute top-3 left-3 bg-purple-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Marketing</span></div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-sm text-gray-500"><span>★ 4.7</span><span>·</span><span>72 lessons</span></div>
+          <h3 class="font-display font-bold text-lg mt-2"><a href="course-detail.html" class="hover:text-brand">Digital Marketing 101</a></h3>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-sky/20 grid place-items-center text-sky text-sm font-bold">S</span><span class="text-sm text-gray-600">Sofia Reyes</span></div>
+            <span class="font-display font-extrabold text-brand">$39</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card-hover rounded-2xl overflow-hidden border border-gray-100 bg-white">
+        <div class="relative"><img src="assets/images/courses/courses-10.jpg" alt="" class="h-48 w-full object-cover" /><span class="absolute top-3 left-3 bg-amber-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Business</span></div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-sm text-gray-500"><span>★ 4.9</span><span>·</span><span>110 lessons</span></div>
+          <h3 class="font-display font-bold text-lg mt-2"><a href="course-detail.html" class="hover:text-brand">Startup & Entrepreneurship</a></h3>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-brand/20 grid place-items-center text-brand text-sm font-bold">D</span><span class="text-sm text-gray-600">David Kim</span></div>
+            <span class="font-display font-extrabold text-brand">$59</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card-hover rounded-2xl overflow-hidden border border-gray-100 bg-white">
+        <div class="relative"><img src="assets/images/courses/courses-12.jpg" alt="" class="h-48 w-full object-cover" /><span class="absolute top-3 left-3 bg-pink-500 text-white text-xs font-semibold px-3 py-1 rounded-full">Photography</span></div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-sm text-gray-500"><span>★ 4.8</span><span>·</span><span>64 lessons</span></div>
+          <h3 class="font-display font-bold text-lg mt-2"><a href="course-detail.html" class="hover:text-brand">Photography from Zero</a></h3>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-sky/20 grid place-items-center text-sky text-sm font-bold">N</span><span class="text-sm text-gray-600">Nina Park</span></div>
+            <span class="font-display font-extrabold text-brand">$45</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card-hover rounded-2xl overflow-hidden border border-gray-100 bg-white">
+        <div class="relative"><img src="assets/images/courses/courses-3.jpg" alt="" class="h-48 w-full object-cover" /><span class="absolute top-3 left-3 bg-teal-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Data</span></div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-sm text-gray-500"><span>★ 4.9</span><span>·</span><span>140 lessons</span></div>
+          <h3 class="font-display font-bold text-lg mt-2"><a href="course-detail.html" class="hover:text-brand">Data Science with Python</a></h3>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-brand/20 grid place-items-center text-brand text-sm font-bold">R</span><span class="text-sm text-gray-600">Ravi Shah</span></div>
+            <span class="font-display font-extrabold text-brand">$69</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="bg-gray-50 py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand font-semibold">CATEGORIES</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">Explore by category</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5">
+        <a href="courses.html" class="group rounded-2xl bg-white border border-gray-100 p-6 text-center card-hover">
+          <div class="text-3xl">💻</div><div class="font-semibold mt-3 group-hover:text-brand">Development</div></a>
+        <a href="courses.html" class="group rounded-2xl bg-white border border-gray-100 p-6 text-center card-hover">
+          <div class="text-3xl">🎨</div><div class="font-semibold mt-3 group-hover:text-brand">Design</div></a>
+        <a href="courses.html" class="group rounded-2xl bg-white border border-gray-100 p-6 text-center card-hover">
+          <div class="text-3xl">📈</div><div class="font-semibold mt-3 group-hover:text-brand">Marketing</div></a>
+        <a href="courses.html" class="group rounded-2xl bg-white border border-gray-100 p-6 text-center card-hover">
+          <div class="text-3xl">📊</div><div class="font-semibold mt-3 group-hover:text-brand">Data & AI</div></a>
+        <a href="courses.html" class="group rounded-2xl bg-white border border-gray-100 p-6 text-center card-hover">
+          <div class="text-3xl">📷</div><div class="font-semibold mt-3 group-hover:text-brand">Photography</div></a>
+        <a href="courses.html" class="group rounded-2xl bg-white border border-gray-100 p-6 text-center card-hover">
+          <div class="text-3xl">💼</div><div class="font-semibold mt-3 group-hover:text-brand">Business</div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Why us -->
+  <section class="max-w-7xl mx-auto px-4 py-20 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="relative">
+      <img src="assets/images/about/h-instructor-img-1.jpg" alt="" class="rounded-3xl w-full object-cover h-[460px]" />
+      <div class="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow-xl p-5 hidden sm:block">
+        <div class="font-display text-3xl font-extrabold text-brand">98%</div>
+        <div class="text-sm text-gray-500">completion rate</div>
+      </div>
+    </div>
+    <div>
+      <span class="text-brand font-semibold">WHY EDUPORTO</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">A learning experience built around you</h2>
+      <p class="mt-5 text-gray-600">We combine expert-led video lessons, hands-on projects and a supportive community so you don't just watch — you actually build.</p>
+      <div class="mt-6 space-y-4">
+        <div class="flex gap-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-brand-light text-brand grid place-items-center">✓</span><div><h4 class="font-semibold">Expert instructors</h4><p class="text-sm text-gray-500">Learn from professionals with real industry experience.</p></div></div>
+        <div class="flex gap-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-brand-light text-brand grid place-items-center">✓</span><div><h4 class="font-semibold">Learn at your pace</h4><p class="text-sm text-gray-500">Lifetime access to every course you enroll in.</p></div></div>
+        <div class="flex gap-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-brand-light text-brand grid place-items-center">✓</span><div><h4 class="font-semibold">Certificates</h4><p class="text-sm text-gray-500">Earn shareable certificates when you finish a course.</p></div></div>
+      </div>
+      <a href="about.html" class="inline-block mt-8 px-7 py-3.5 rounded-full bg-ink text-white font-semibold hover:bg-brand transition">About us</a>
+    </div>
+  </section>
+
+  <!-- Become a teacher CTA -->
+  <section class="max-w-7xl mx-auto px-4 pb-20">
+    <div class="relative rounded-3xl overflow-hidden">
+      <img src="assets/images/about/become-a-teacher-slider.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-ink/80"></div>
+      <div class="relative text-white p-10 lg:p-16 max-w-2xl">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold">Share your knowledge. Become an instructor.</h2>
+        <p class="mt-4 text-white/80">Join 320+ instructors teaching on EduPorto. Create courses, reach a global audience and earn while you teach.</p>
+        <a href="contact.html" class="inline-block mt-7 px-7 py-3.5 rounded-full bg-brand text-white font-semibold hover:bg-brand-dark transition">Become a teacher</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest news -->
+  <section class="bg-gray-50 py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-brand font-semibold">FROM THE BLOG</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">Latest news & articles</h2>
+        </div>
+        <a href="news.html" class="text-sky font-semibold hover:underline">All articles →</a>
+      </div>
+      <div class="grid md:grid-cols-3 gap-7">
+        <a href="post.html" class="card-hover bg-white rounded-2xl overflow-hidden border border-gray-100">
+          <img src="assets/images/blog/blog-img-15-1.jpg" alt="" class="h-48 w-full object-cover" />
+          <div class="p-5"><span class="text-xs text-brand font-semibold">CAREER</span><h3 class="font-display font-bold text-lg mt-1 hover:text-brand">How to land your first developer job</h3><p class="text-sm text-gray-500 mt-2">Practical steps to build a portfolio that gets noticed.</p></div>
+        </a>
+        <a href="post.html" class="card-hover bg-white rounded-2xl overflow-hidden border border-gray-100">
+          <img src="assets/images/blog/blog-img-16-1.jpg" alt="" class="h-48 w-full object-cover" />
+          <div class="p-5"><span class="text-xs text-brand font-semibold">DESIGN</span><h3 class="font-display font-bold text-lg mt-1 hover:text-brand">5 UI trends to watch in 2026</h3><p class="text-sm text-gray-500 mt-2">What's shaping interfaces this year and beyond.</p></div>
+        </a>
+        <a href="post.html" class="card-hover bg-white rounded-2xl overflow-hidden border border-gray-100">
+          <img src="assets/images/blog/blog-img-12-1.jpg" alt="" class="h-48 w-full object-cover" />
+          <div class="p-5"><span class="text-xs text-brand font-semibold">DATA</span><h3 class="font-display font-bold text-lg mt-1 hover:text-brand">Getting started with Python for data</h3><p class="text-sm text-gray-500 mt-2">A friendly path from zero to your first chart.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="bg-brand text-white py-16">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="font-display text-3xl font-extrabold">Get course updates in your inbox</h2>
+      <p class="mt-3 text-white/80">No spam. Just new courses, free resources and tips.</p>
+      <form class="mt-7 flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="return false;">
+        <input type="email" placeholder="you@email.com" class="flex-1 px-4 py-3 rounded-full outline-none text-ink" />
+        <button class="px-6 py-3 rounded-full bg-ink text-white font-semibold hover:bg-ink/80 transition">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-white/70">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-2 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold">E</span>
+          <span class="font-display font-extrabold text-xl text-white">Edu<span class="text-brand">Porto</span></span>
+        </a>
+        <p class="text-sm">Modern online learning for everyone. Learn anytime, anywhere.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">All courses</a></li>
+          <li><a href="about.html" class="hover:text-brand">About us</a></li>
+          <li><a href="news.html" class="hover:text-brand">News</a></li>
+          <li><a href="contact.html" class="hover:text-brand">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Categories</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">Development</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Design</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Marketing</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Data & AI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Get in touch</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📞 +1 (555) 123-4567</li>
+          <li>✉️ hello@eduporto.com</li>
+          <li>📍 123 Learning St, Remote</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-sm text-white/50">© <span id="year"></span> EduPorto. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

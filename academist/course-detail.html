@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI/UX Design Masterclass — EduPorto</title>
+  <meta name="description" content="Course detail: UI/UX Design Masterclass. Learn user research, wireframing, prototyping and more." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Poppins', 'sans-serif'] },
+          colors: { brand: { DEFAULT: '#00b894', dark: '#009e7f', light: '#e6fbf5' }, ink: '#1f2a44', sky: { DEFAULT: '#0984e3', dark: '#0769b5' } },
+        },
+      },
+    };
+  </script>
+  <style>
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: #00b894; transition: width .25s; }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  </style>
+</head>
+<body class="font-sans text-ink bg-white">
+
+  <div class="bg-ink text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 h-10 flex items-center justify-between">
+      <div class="flex items-center gap-5 hidden sm:flex">
+        <span class="flex items-center gap-2"><span class="text-brand">📞</span> +1 (555) 123-4567</span>
+        <span class="flex items-center gap-2"><span class="text-brand">✉️</span> hello@eduporto.com</span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <a href="login.html" class="hover:text-brand transition">Log in</a>
+        <a href="contact.html" class="hover:text-brand transition">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="w-10 h-10 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold text-xl">E</span>
+        <span class="font-display font-extrabold text-2xl tracking-tight">Edu<span class="text-brand">Porto</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 font-medium">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="courses.html" class="nav-link active">Courses</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="courses.html" class="px-5 py-2.5 rounded-full bg-ink text-white hover:bg-brand transition font-medium">Browse courses</a>
+      </div>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-gray-100 bg-white">
+      <nav class="flex flex-col px-4 py-4 gap-1 font-medium">
+        <a href="index.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Home</a>
+        <a href="about.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">About</a>
+        <a href="courses.html" class="px-3 py-3 rounded-lg bg-brand-light text-brand">Courses</a>
+        <a href="news.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">News</a>
+        <a href="contact.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-4 py-12">
+      <nav class="text-sm text-white/60">Home / <a href="courses.html" class="hover:text-brand">Courses</a> / <span class="text-brand">UI/UX Design Masterclass</span></nav>
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        <span class="bg-brand text-white text-xs font-semibold px-3 py-1 rounded-full">Design</span>
+        <span class="text-white/70 text-sm">★ 4.9 · 128 lessons · 14h · Beginner</span>
+      </div>
+      <h1 class="font-display text-3xl sm:text-4xl font-extrabold mt-3 max-w-3xl">UI/UX Design Masterclass</h1>
+      <p class="mt-3 text-white/75 max-w-2xl">Go from beginner to confident product designer. Learn research, wireframing, prototyping and building a portfolio that gets you hired.</p>
+      <div class="flex items-center gap-3 mt-5">
+        <img src="assets/images/about/h-instructor-img-1.jpg" alt="" class="w-10 h-10 rounded-full object-cover" />
+        <div class="text-sm"><span class="text-white/60">Created by</span> <span class="font-semibold">Amelia Stone</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 py-14 grid lg:grid-cols-3 gap-10">
+    <div class="lg:col-span-2">
+      <img src="assets/images/courses/courses-2-7.jpg" alt="" class="rounded-2xl w-full h-72 object-cover" />
+      <h2 class="font-display text-2xl font-extrabold mt-8">What you'll learn</h2>
+      <div class="grid sm:grid-cols-2 gap-3 mt-4">
+        <div class="flex gap-3"><span class="text-brand">✓</span><span class="text-sm">Run user research and turn insights into flows</span></div>
+        <div class="flex gap-3"><span class="text-brand">✓</span><span class="text-sm">Wireframe and prototype in Figma</span></div>
+        <div class="flex gap-3"><span class="text-brand">✓</span><span class="text-sm">Build a consistent design system</span></div>
+        <div class="flex gap-3"><span class="text-brand">✓</span><span class="text-sm">Test and iterate with real users</span></div>
+        <div class="flex gap-3"><span class="text-brand">✓</span><span class="text-sm">Present your work to stakeholders</span></div>
+        <div class="flex gap-3"><span class="text-brand">✓</span><span class="text-sm">Ship a portfolio case study</span></div>
+      </div>
+
+      <h2 class="font-display text-2xl font-extrabold mt-10">Curriculum</h2>
+      <div class="mt-4 divide-y border border-gray-100 rounded-2xl overflow-hidden">
+        <div class="flex items-center justify-between p-4 hover:bg-gray-50"><div><span class="font-semibold">1. Design foundations</span><div class="text-xs text-gray-500">8 lessons · 1h 10m</div></div><span class="text-brand text-sm">Preview</span></div>
+        <div class="flex items-center justify-between p-4 hover:bg-gray-50"><div><span class="font-semibold">2. User research</span><div class="text-xs text-gray-500">10 lessons · 1h 40m</div></div><span class="text-gray-400 text-sm">🔒</span></div>
+        <div class="flex items-center justify-between p-4 hover:bg-gray-50"><div><span class="font-semibold">3. Wireframing & prototyping</span><div class="text-xs text-gray-500">14 lessons · 2h 05m</div></div><span class="text-gray-400 text-sm">🔒</span></div>
+        <div class="flex items-center justify-between p-4 hover:bg-gray-50"><div><span class="font-semibold">4. Design systems</span><div class="text-xs text-gray-500">12 lessons · 1h 50m</div></div><span class="text-gray-400 text-sm">🔒</span></div>
+        <div class="flex items-center justify-between p-4 hover:bg-gray-50"><div><span class="font-semibold">5. Portfolio & career</span><div class="text-xs text-gray-500">9 lessons · 1h 25m</div></div><span class="text-gray-400 text-sm">🔒</span></div>
+      </div>
+    </div>
+
+    <!-- Enroll card -->
+    <aside>
+      <div class="bg-white border border-gray-100 rounded-2xl shadow-lg p-6 sticky top-24">
+        <div class="font-display text-3xl font-extrabold text-brand">$49<span class="text-base text-gray-400 font-medium"> / one-time</span></div>
+        <ul class="mt-4 space-y-2 text-sm text-gray-600">
+          <li class="flex gap-2"><span class="text-brand">✓</span> 128 lessons</li>
+          <li class="flex gap-2"><span class="text-brand">✓</span> 14 hours of video</li>
+          <li class="flex gap-2"><span class="text-brand">✓</span> Lifetime access</li>
+          <li class="flex gap-2"><span class="text-brand">✓</span> Certificate of completion</li>
+        </ul>
+        <a href="contact.html" class="block text-center mt-6 px-6 py-3 rounded-full bg-brand text-white font-semibold hover:bg-brand-dark transition">Enroll now</a>
+        <a href="#" class="block text-center mt-3 px-6 py-3 rounded-full border border-gray-200 hover:bg-gray-50 transition">Add to wishlist</a>
+        <p class="text-center text-xs text-gray-400 mt-4">30-day money-back guarantee</p>
+      </div>
+    </aside>
+  </section>
+
+  <footer class="bg-ink text-white/70">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-2 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold">E</span>
+          <span class="font-display font-extrabold text-xl text-white">Edu<span class="text-brand">Porto</span></span>
+        </a>
+        <p class="text-sm">Modern online learning for everyone. Learn anytime, anywhere.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">All courses</a></li>
+          <li><a href="about.html" class="hover:text-brand">About us</a></li>
+          <li><a href="news.html" class="hover:text-brand">News</a></li>
+          <li><a href="contact.html" class="hover:text-brand">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Categories</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">Development</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Design</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Marketing</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Data & AI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Get in touch</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📞 +1 (555) 123-4567</li>
+          <li>✉️ hello@eduporto.com</li>
+          <li>📍 123 Learning St, Remote</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-sm text-white/50">© <span id="year"></span> EduPorto. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

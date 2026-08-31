@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — EduPorto</title>
+  <meta name="description" content="Learn about EduPorto, our mission and the team behind the platform." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Poppins', 'sans-serif'] },
+          colors: { brand: { DEFAULT: '#00b894', dark: '#009e7f', light: '#e6fbf5' }, ink: '#1f2a44', sky: { DEFAULT: '#0984e3', dark: '#0769b5' } },
+        },
+      },
+    };
+  </script>
+  <style>
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: #00b894; transition: width .25s; }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  </style>
+</head>
+<body class="font-sans text-ink bg-white">
+
+  <div class="bg-ink text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 h-10 flex items-center justify-between">
+      <div class="flex items-center gap-5 hidden sm:flex">
+        <span class="flex items-center gap-2"><span class="text-brand">📞</span> +1 (555) 123-4567</span>
+        <span class="flex items-center gap-2"><span class="text-brand">✉️</span> hello@eduporto.com</span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <a href="login.html" class="hover:text-brand transition">Log in</a>
+        <a href="contact.html" class="hover:text-brand transition">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="w-10 h-10 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold text-xl">E</span>
+        <span class="font-display font-extrabold text-2xl tracking-tight">Edu<span class="text-brand">Porto</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 font-medium">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="courses.html" class="px-5 py-2.5 rounded-full bg-ink text-white hover:bg-brand transition font-medium">Browse courses</a>
+      </div>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-gray-100 bg-white">
+      <nav class="flex flex-col px-4 py-4 gap-1 font-medium">
+        <a href="index.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Home</a>
+        <a href="about.html" class="px-3 py-3 rounded-lg bg-brand-light text-brand">About</a>
+        <a href="courses.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Courses</a>
+        <a href="news.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">News</a>
+        <a href="contact.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Contact</a>
+        <a href="courses.html" class="mt-2 px-3 py-3 rounded-lg bg-ink text-white text-center">Browse courses</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page header -->
+  <section class="bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <nav class="text-sm text-white/60">Home / <span class="text-brand">About</span></nav>
+      <h1 class="font-display text-4xl sm:text-5xl font-extrabold mt-3">About EduPorto</h1>
+      <p class="mt-4 max-w-2xl text-white/75">We believe great education should be accessible to everyone. That's why we built a platform where the best instructors meet curious learners.</p>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="max-w-7xl mx-auto px-4 py-20 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <span class="text-brand font-semibold">OUR MISSION</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">Helping people build skills that matter</h2>
+      <p class="mt-5 text-gray-600">EduPorto started with a simple idea: learning should be practical, affordable and fun. Today we serve 85,000+ students across the globe with courses in tech, design, business and more.</p>
+      <div class="mt-8 grid grid-cols-2 gap-6">
+        <div><div class="font-display text-3xl font-extrabold text-brand">2019</div><div class="text-sm text-gray-500">Founded</div></div>
+        <div><div class="font-display text-3xl font-extrabold text-brand">120+</div><div class="text-sm text-gray-500">Countries reached</div></div>
+        <div><div class="font-display text-3xl font-extrabold text-brand">320</div><div class="text-sm text-gray-500">Instructors</div></div>
+        <div><div class="font-display text-3xl font-extrabold text-brand">4.9★</div><div class="text-sm text-gray-500">Avg. rating</div></div>
+      </div>
+    </div>
+    <div class="relative">
+      <img src="assets/images/about/become-a-teacher-slider.jpg" alt="" class="rounded-3xl w-full object-cover h-[460px]" />
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="bg-gray-50 py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand font-semibold">WHAT WE VALUE</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">Principles that guide us</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="bg-white rounded-2xl p-7 border border-gray-100">
+          <div class="w-12 h-12 rounded-xl bg-brand-light text-brand grid place-items-center text-xl">🎯</div>
+          <h3 class="font-display font-bold text-lg mt-4">Practical first</h3>
+          <p class="text-sm text-gray-500 mt-2">Every course ends with a project you can show off.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-gray-100">
+          <div class="w-12 h-12 rounded-xl bg-brand-light text-brand grid place-items-center text-xl">🌍</div>
+          <h3 class="font-display font-bold text-lg mt-4">Accessible</h3>
+          <p class="text-sm text-gray-500 mt-2">Affordable pricing and subtitles in many languages.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-gray-100">
+          <div class="w-12 h-12 rounded-xl bg-brand-light text-brand grid place-items-center text-xl">🤝</div>
+          <h3 class="font-display font-bold text-lg mt-4">Community</h3>
+          <p class="text-sm text-gray-500 mt-2">Learn together with peers and mentors in every course.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="max-w-7xl mx-auto px-4 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-brand font-semibold">THE TEAM</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-extrabold mt-2">Meet our instructors</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
+      <div class="text-center">
+        <img src="assets/images/about/h-instructor-img-1.jpg" alt="" class="w-28 h-28 rounded-full object-cover mx-auto" />
+        <h3 class="font-semibold mt-4">Amelia Stone</h3><p class="text-sm text-gray-500">Design lead</p>
+      </div>
+      <div class="text-center">
+        <img src="assets/images/blog/blog-img-12-1.jpg" alt="" class="w-28 h-28 rounded-full object-cover mx-auto" />
+        <h3 class="font-semibold mt-4">Marcus Lee</h3><p class="text-sm text-gray-500">Engineering</p>
+      </div>
+      <div class="text-center">
+        <img src="assets/images/blog/blog-img-15-1.jpg" alt="" class="w-28 h-28 rounded-full object-cover mx-auto" />
+        <h3 class="font-semibold mt-4">Sofia Reyes</h3><p class="text-sm text-gray-500">Marketing</p>
+      </div>
+      <div class="text-center">
+        <img src="assets/images/blog/blog-img-16-1.jpg" alt="" class="w-28 h-28 rounded-full object-cover mx-auto" />
+        <h3 class="font-semibold mt-4">Ravi Shah</h3><p class="text-sm text-gray-500">Data science</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="max-w-7xl mx-auto px-4 pb-20">
+    <div class="relative rounded-3xl overflow-hidden">
+      <img src="assets/images/about/tetimonials-left-m-2.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-brand/85"></div>
+      <div class="relative text-white p-10 lg:p-16 text-center max-w-2xl mx-auto">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold">Ready to start learning?</h2>
+        <p class="mt-4 text-white/85">Join thousands of students already growing their careers with EduPorto.</p>
+        <a href="courses.html" class="inline-block mt-7 px-7 py-3.5 rounded-full bg-white text-brand font-semibold hover:bg-gray-100 transition">Browse courses</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-ink text-white/70">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-2 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold">E</span>
+          <span class="font-display font-extrabold text-xl text-white">Edu<span class="text-brand">Porto</span></span>
+        </a>
+        <p class="text-sm">Modern online learning for everyone. Learn anytime, anywhere.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">All courses</a></li>
+          <li><a href="about.html" class="hover:text-brand">About us</a></li>
+          <li><a href="news.html" class="hover:text-brand">News</a></li>
+          <li><a href="contact.html" class="hover:text-brand">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Categories</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">Development</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Design</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Marketing</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Data & AI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Get in touch</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📞 +1 (555) 123-4567</li>
+          <li>✉️ hello@eduporto.com</li>
+          <li>📍 123 Learning St, Remote</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-sm text-white/50">© <span id="year"></span> EduPorto. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

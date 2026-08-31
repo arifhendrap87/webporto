@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to land your first developer job — EduPorto</title>
+  <meta name="description" content="Practical steps to build a portfolio that gets noticed by hiring managers." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Poppins', 'sans-serif'] },
+          colors: { brand: { DEFAULT: '#00b894', dark: '#009e7f', light: '#e6fbf5' }, ink: '#1f2a44', sky: { DEFAULT: '#0984e3', dark: '#0769b5' } },
+        },
+      },
+    };
+  </script>
+  <style>
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: #00b894; transition: width .25s; }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  </style>
+</head>
+<body class="font-sans text-ink bg-white">
+
+  <div class="bg-ink text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 h-10 flex items-center justify-between">
+      <div class="flex items-center gap-5 hidden sm:flex">
+        <span class="flex items-center gap-2"><span class="text-brand">📞</span> +1 (555) 123-4567</span>
+        <span class="flex items-center gap-2"><span class="text-brand">✉️</span> hello@eduporto.com</span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <a href="login.html" class="hover:text-brand transition">Log in</a>
+        <a href="contact.html" class="hover:text-brand transition">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <span class="w-10 h-10 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold text-xl">E</span>
+        <span class="font-display font-extrabold text-2xl tracking-tight">Edu<span class="text-brand">Porto</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 font-medium">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="news.html" class="nav-link active">News</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="courses.html" class="px-5 py-2.5 rounded-full bg-ink text-white hover:bg-brand transition font-medium">Browse courses</a>
+      </div>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-gray-100" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-gray-100 bg-white">
+      <nav class="flex flex-col px-4 py-4 gap-1 font-medium">
+        <a href="index.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Home</a>
+        <a href="about.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">About</a>
+        <a href="courses.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Courses</a>
+        <a href="news.html" class="px-3 py-3 rounded-lg bg-brand-light text-brand">News</a>
+        <a href="contact.html" class="px-3 py-3 rounded-lg hover:bg-gray-50">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <nav class="text-sm text-gray-500"><a href="news.html" class="hover:text-brand">News</a> / <span class="text-brand">Career</span></nav>
+    <h1 class="font-display text-3xl sm:text-4xl font-extrabold mt-3">How to land your first developer job</h1>
+    <div class="flex items-center gap-3 mt-4 text-sm text-gray-500">
+      <span>By Marcus Lee</span><span>·</span><span>Aug 24, 2026</span><span>·</span><span>5 min read</span>
+    </div>
+    <img src="assets/images/blog/blog-img-15-1.jpg" alt="" class="w-full h-72 object-cover rounded-2xl mt-6" />
+
+    <div class="prose max-w-none mt-8 space-y-5 text-gray-700 leading-relaxed">
+      <p>Landing your first developer role feels daunting, but it rarely comes down to knowing everything. It comes down to showing that you can solve problems and keep learning. Here are the steps that actually move the needle.</p>
+      <h2 class="font-display text-2xl font-bold text-ink">1. Build a small portfolio with real projects</h2>
+      <p>You don't need ten projects. You need two or three that are finished, deployed, and explained. A to-do app is fine if it's polished and live. Write a short README that explains your decisions.</p>
+      <h2 class="font-display text-2xl font-bold text-ink">2. Learn to talk about your work</h2>
+      <p>Practice explaining a project in two minutes: the problem, your approach, what you'd do differently. This is what interviews really test.</p>
+      <h2 class="font-display text-2xl font-bold text-ink">3. Apply deliberately</h2>
+      <p>Quality beats quantity. Tailor each application, and follow up. A short, thoughtful note to a recruruiter outperforms a hundred cold sprays.</p>
+      <blockquote class="border-l-4 border-brand pl-4 italic text-ink">"The best portfolio is one project you actually finished and can defend."</blockquote>
+      <p>Keep showing up. The first offer is the hardest; everything after builds on it.</p>
+    </div>
+
+    <div class="mt-10 flex items-center gap-3">
+      <span class="text-sm text-gray-500">Share:</span>
+      <a href="#" class="w-9 h-9 grid place-items-center rounded-full bg-gray-100 hover:bg-brand hover:text-white">in</a>
+      <a href="#" class="w-9 h-9 grid place-items-center rounded-full bg-gray-100 hover:bg-brand hover:text-white">tw</a>
+    </div>
+
+    <div class="mt-12 p-6 bg-gray-50 rounded-2xl flex flex-col sm:flex-row items-center gap-4">
+      <img src="assets/images/blog/blog-img-12-1.jpg" alt="" class="w-16 h-16 rounded-full object-cover" />
+      <div class="text-center sm:text-left">
+        <h4 class="font-semibold">Marcus Lee</h4>
+        <p class="text-sm text-gray-500">Engineering instructor at EduPorto. Loves clean code and clearer explanations.</p>
+      </div>
+    </div>
+
+    <a href="news.html" class="inline-block mt-10 text-sky font-semibold hover:underline">← Back to all articles</a>
+  </article>
+
+  <footer class="bg-ink text-white/70">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-2 mb-4">
+          <span class="w-9 h-9 rounded-xl bg-brand text-white grid place-items-center font-display font-extrabold">E</span>
+          <span class="font-display font-extrabold text-xl text-white">Edu<span class="text-brand">Porto</span></span>
+        </a>
+        <p class="text-sm">Modern online learning for everyone. Learn anytime, anywhere.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">All courses</a></li>
+          <li><a href="about.html" class="hover:text-brand">About us</a></li>
+          <li><a href="news.html" class="hover:text-brand">News</a></li>
+          <li><a href="contact.html" class="hover:text-brand">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Categories</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="courses.html" class="hover:text-brand">Development</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Design</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Marketing</a></li>
+          <li><a href="courses.html" class="hover:text-brand">Data & AI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Get in touch</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📞 +1 (555) 123-4567</li>
+          <li>✉️ hello@eduporto.com</li>
+          <li>📍 123 Learning St, Remote</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-sm text-white/50">© <span id="year"></span> EduPorto. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
