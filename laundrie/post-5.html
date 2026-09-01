@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laundrie — Duis aute irure dolor in repre</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { primary:'#16B5C4', secondary:'#0E7490', dark:'#0F172A', grayCustom:'#5B5D62', lightBg:'#F0FDFA' },
+    fontFamily: { inter:['Inter','sans-serif'] }
+  }}
+}
+</script>
+</head>
+<body class="font-inter text-dark"><header class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/images/2025/05/logo-laundrie.png" alt="Laundrie" class="h-10 w-auto">
+        <div><span class="text-2xl font-extrabold text-dark">Laundrie</span><span class="block text-sm font-bold text-primary uppercase tracking-widest">Laundry Services</span></div>
+      </a>
+      <nav class="hidden md:flex items-center gap-8"><a href="index.html" class="font-semibold text-dark hover:text-primary transition">Home</a><a href="about.html" class="font-semibold text-dark hover:text-primary transition">About</a><a href="services.html" class="font-semibold text-dark hover:text-primary transition">Services</a><a href="news.html" class="font-semibold text-primary transition">News</a><a href="pricing-table.html" class="font-semibold text-dark hover:text-primary transition">Pricing</a><a href="contact.html" class="font-semibold text-dark hover:text-primary transition">Contact</a></nav>
+      <div class="hidden md:block"><a href="contact.html" class="inline-block bg-primary hover:bg-secondary text-white font-semibold px-6 py-3 rounded-lg transition shadow-lg">Request a Quote</a></div>
+      <button id="mb" class="md:hidden text-dark p-2"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </div>
+  <div id="mnu" class="hidden md:hidden bg-white border-t"><div class="px-4 py-4 space-y-3"><a href="index.html" class="font-semibold text-dark hover:text-primary transition">Home</a><a href="about.html" class="font-semibold text-dark hover:text-primary transition">About</a><a href="services.html" class="font-semibold text-dark hover:text-primary transition">Services</a><a href="news.html" class="font-semibold text-primary transition">News</a><a href="pricing-table.html" class="font-semibold text-dark hover:text-primary transition">Pricing</a><a href="contact.html" class="font-semibold text-dark hover:text-primary transition">Contact</a></div></div>
+</header>
+<script>document.getElementById('mb')?.addEventListener('click',()=>document.getElementById('mnu').classList.toggle('hidden'));</script><main><section class="py-16"><div class="max-w-3xl mx-auto px-4">
+  <span class="text-primary text-sm">26 May</span><h1 class="text-3xl font-extrabold text-dark mb-6">Duis aute irure dolor in reprehen dolore</h1>
+  <img src="assets/images/2025/05/hero-2-1024x683.jpg" class="rounded-2xl mb-6 w-full">
+  <p class="text-grayCustom mb-4">Teritatis et quasi architecto. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolore mque laudantium, totam rem aperiam eaque ipsa quae ab illo invent.</p><p class="text-grayCustom mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p class="text-grayCustom">Teritatis et quasi architecto. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolore mque laudantium, totam rem aperiam eaque ipsa quae ab illo invent.</p>
+  <div class="mt-8"><a href="news.html" class="inline-block bg-primary hover:bg-secondary text-white font-semibold px-6 py-3 rounded-lg transition shadow-lg">Back to News</a></div>
+</div></section></main><footer class="bg-dark text-gray-300 py-12">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+    <div><img src="assets/images/2025/05/logo-light.png" alt="Laundrie" class="h-10 mb-4"><p>Laundry services you can trust. Freshness delivered to your door.</p></div>
+    <div><h4 class="text-white font-bold mb-3">Quick Links</h4><ul class="space-y-2"><li><a href="about.html" class="hover:text-primary">About</a></li><li><a href="services.html" class="hover:text-primary">Services</a></li><li><a href="pricing-table.html" class="hover:text-primary">Pricing</a></li><li><a href="news.html" class="hover:text-primary">News</a></li><li><a href="faq.html" class="hover:text-primary">Faq</a></li><li><a href="testimonials.html" class="hover:text-primary">Testimonials</a></li></ul></div>
+    <div><h4 class="text-white font-bold mb-3">Contact</h4><p>99 S.t Jomblo Park Pekanbaru 28292, Indonesia</p><p>+1 654-123987</p><p>info@yoursite.com</p></div>
+    <div><h4 class="text-white font-bold mb-3">Follow Us</h4><div class="flex gap-3"><a href="#" class="hover:text-primary">FB</a><a href="#" class="hover:text-primary">TW</a><a href="#" class="hover:text-primary">IG</a><a href="#" class="hover:text-primary">YT</a></div></div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 mt-8 pt-6 border-t border-gray-700 text-sm">Copyright 2024 © Laundrie Template Kits. Designed by Tak Desain.</div>
+</footer></body></html>
